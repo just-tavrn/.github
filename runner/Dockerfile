@@ -17,7 +17,7 @@
 # cache and so picks up a new stable release and the distribution's updates.
 
 # Valkey for the cluster tests (TAVRN_TEST_CACHE_URL), one private instance per runner container.
-FROM valkey/valkey:9.1.3@sha256:3add1a336a920ea54770a001ab6feb3da5fceea96a40373a3a2cd469b815f0b7 AS valkey
+FROM valkey/valkey:9.2.2@sha256:1789cb9924bde095461d6d1f4543deefa5929aaff7808a86f4b8f0f275a60b91 AS valkey
 # livekit-server for the voice tests, the same release the node image ships.
 FROM livekit/livekit-server:v1.13.9@sha256:d0c04791bf63ca8dcea123571827d56ba9504bd57c8d5de60ee03b5408cc3154 AS livekit
 
