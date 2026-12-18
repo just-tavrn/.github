@@ -143,7 +143,7 @@ jobs:
         if: ${{ inputs.submodules != '' && inputs.submodules != 'false' }}
         working-directory: .
         run: git submodule update --init ${{ inputs.submodules == 'recursive' && '--recursive' || '' }}
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # v1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
         if: ${{ inputs.rust-wasm && runner.environment == 'github-hosted' }}
         with:
           toolchain: stable
@@ -155,7 +155,7 @@ jobs:
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
           package_json_file: ${{ inputs.working-directory }}/package.json
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: ${{ runner.environment == 'github-hosted' }}
         with:
           node-version: ${{ inputs.node-version }}
