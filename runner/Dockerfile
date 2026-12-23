@@ -22,7 +22,7 @@ FROM valkey/valkey:9.1.3@sha256:3add1a336a920ea54770a001ab6feb3da5fceea96a40373a
 FROM livekit/livekit-server:v1.13.9@sha256:d0c04791bf63ca8dcea123571827d56ba9504bd57c8d5de60ee03b5408cc3154 AS livekit
 
 # Base image (Dependabot keeps tag and digest current; the runner version is the tag).
-FROM myoung34/github-runner:2.338.2-ubuntu-noble@sha256:23e3a4a1da30de5b462ad0ae13d901288e803a688075c3b9b5bb79b7148c07fa
+FROM myoung34/github-runner:2.339.1-ubuntu-noble@sha256:756c0a39b4df358e976857e99e64dc114726c3603620332e1029753bc9cf556d
 
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
 
